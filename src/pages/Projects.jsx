@@ -2,31 +2,34 @@
 import React from "react";
 import SectionTitle from "../components/SectionTitle";
 import ProjectCard from "../components/ProjectCard";
-
+import Portfolio from "../assets/Portfolio.png";
+import LearnGauge from "../assets/LearnGauge.png";
+import Counter from "../assets/Counter.png";
+import TODO from "../assets/TODO.png";
 const projects = [
   { 
     title: "Portfolio Website", 
     desc: "A modern personal portfolio built with React.js & Tailwind CSS.", 
-    img: "https://raw.githubusercontent.com/USERNAME/REPO/main/preview.png", 
-    link: "https://github.com/USERNAME/portfolio"
+    img:Portfolio, 
+    link: "https://github.com/mennaOsama123/Portfolio_Website"
   },
   { 
-    title: "E-commerce Store", 
-    desc: "Full-featured e-commerce app with cart, checkout, and payment gateway.", 
-    img: "https://raw.githubusercontent.com/USERNAME/REPO/main/preview.png", 
-    link: "https://github.com/USERNAME/ecommerce-app"
+    title: "LearnGauge", 
+    desc: "AI-powered e-learning platform with interactive quizzes, facial expression feedback, and smart study assistance.", 
+    img: LearnGauge, 
+    link: "https://github.com/mennaOsama123/LearnGauge_Project"
   },
   { 
-    title: "Weather App", 
-    desc: "React app fetching real-time weather data from OpenWeather API.", 
-    img: "https://raw.githubusercontent.com/USERNAME/REPO/main/preview.png", 
-    link: "https://github.com/USERNAME/weather-app"
+    title: "Redux Counter App", 
+    desc: "A simple counter app built using React, Redux, and Tailwind CSS.", 
+    img: Counter, 
+    link: "https://github.com/mennaOsama123/redux-counter-app"
   },
   { 
-    title: "Chat Application", 
-    desc: "Real-time chat app built with React and Firebase.", 
-    img: "https://raw.githubusercontent.com/USERNAME/REPO/main/preview.png", 
-    link: "https://github.com/USERNAME/chat-app"
+    title: "TODO App", 
+    desc: "Todo app built with React & Tailwind to organize your tasks effortlessly.", 
+    img: TODO, 
+    link: "https://github.com/mennaOsama123/TODO"
   },
 ];
 
